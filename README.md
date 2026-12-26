@@ -5,7 +5,8 @@
 
 ## **📚 目录**
 - [Data Engineering](#data-engineering)
+- [Python+SQL](#python+sql)
 - [SQL](#sql)
 - [Python](#python)
-- [Power bi](#Power bi)
+- [Power bi](#power-bi)
 
