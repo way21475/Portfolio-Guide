@@ -45,4 +45,4 @@
 
 | Project Link | Project Description | Dashboard Link |
 |---|---|---|
-| 🦄 [Maven Unicorn Challenge](https://github.com/katiehuangx/Maven-Unicorn-Challenge) | Cleansed and transformed data on privately-owned companies (start-ups) valued at over $1 billion using Python. Visualised key insights using Tableau, including the timeline of valuations, the top 10 countries and investors with the highest valuations, the most successful unicorns, and the average time it takes to reach a $1 billion valuation. | [Dashboard](https://public.tableau.com/app/profile/katie.huang/viz/UnicornCompanies_16502745371460/Unicorns?publish=yes) |
+| 🦄 [ecommerce-analysis]([https://github.com/katiehuangx/Maven-Unicorn-Challenge](https://github.com/way21475/ecommerce-analysis-in-power-bi)) | 在这个 Power BI 案例研究中，我将分析一家名为 Whiskique 的在线宠物用品公司的真实电商业务数据集，以挖掘有价值的洞察。利用 Power Query 探索并清洗数据，从而了解该公司的销售表现及客户分布情况。随后，我将使用 DAX 针对分析结果构建富有洞察力的可视化图表。最后，我将综合运用 Power BI 的各项功能，制作仪表板风格的页面，以便回答 Whiskique 高管团队提出的问题。 | [Dashboard](https://public.tableau.com/app/profile/katie.huang/viz/UnicornCompanies_16502745371460/Unicorns?publish=yes) |
