@@ -37,7 +37,7 @@
 
 | Project Link | Area | Project Description | Libraries |    
 |---|---|---|---|
-| 🛍 [Super Store Analysis](https://github.com/katiehuangx/Super-Store-Analysis/blob/main/Super_Store_Analysis.ipynb) | EDA | Analysis of sales data to find out highest revenue and profit product categories and top customer segments. | pandas, matplotlib, seaborn |
+| 🛍 [Super Store Analysis](https://github.com/katiehuangx/Super-Store-Analysis/blob/main/Super_Store_Analysis.ipynb) | EDA | 分析销售数据，找出营收和利润最高的产品类别，以及贡献最大的客户群体。 | pandas, matplotlib, seaborn |
 
 ***
 
