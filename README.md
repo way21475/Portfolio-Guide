@@ -29,7 +29,7 @@
 
 | Project Link | Area of Analysis | Project Description | 
 |---|---|---|
-| 💡 [8-Week SQL Challenges](https://github.com/katiehuangx/8-Week-SQL-Challenge) | Data analysis, data cleaning, data transformation | This repo serves as the solution for the 8 case studies from the [#8WeekSQLChallenge](https://8weeksqlchallenge.com). It showcases my ability to tackle various SQL challenges and demonstrates my proficiency in SQL query writing and problem-solving skills. | 
+| 💡 [8-Week SQL Challenges](https://github.com/way21475/SQL-Challenge) | Data analysis, data cleaning, data transformation | 本仓库收录了 [#8WeekSQLChallenge](https://8weeksqlchallenge.com) 中 8 个案例分析的 SQL 解答，展示了我解决各类 SQL 问题的能力，以及在 SQL 查询编写和问题分析方面的技能。 | 
 
 ***
 
